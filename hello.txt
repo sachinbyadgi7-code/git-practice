@@ -1,6 +1,5 @@
-Hello Git
-Second line of code
-Second line of code
+Hello Git!
 Second line of code
 New feature line
 Third line on feature branch
+Fourth line on feature branch
